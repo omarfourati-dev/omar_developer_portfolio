@@ -172,6 +172,26 @@ export const certificates: ExperienceEntry[] = [
     tags: ["Cybersecurity", "Microsoft Security", "Cloud Security", "GRC"],
   },
   {
+    id: "cert-projektmanagement-steuerung",
+    company: "LinkedIn Learning",
+    role: {
+      de: "Projektmanagement: Steuerung und Controlling",
+      en: "Projektmanagement: Steuerung und Controlling",
+      fr: "Projektmanagement: Steuerung und Controlling",
+      ar: "Projektmanagement: Steuerung und Controlling",
+    },
+    period: "2026",
+    type: "certificate",
+    verifyUrl: "https://www.linkedin.com/learning/certificates/5bb5d6d0d769f88b264e7bae9943b3629ba51933fbcd601831ce113df8bb7e67/",
+    description: {
+      de: "Projekte steuern und kontrollieren: Projektsteuerung, Projektcontrolling, Umgang mit Planabweichungen, Projektfortschritt messen und Reporting (1 Std.).",
+      en: "Steering and controlling projects: project control, project monitoring, handling deviations from the plan, measuring progress and reporting (1 h).",
+      fr: "Piloter et contrôler un projet : pilotage, contrôle de projet, gestion des écarts au plan, mesure de l’avancement et reporting (1 h).",
+      ar: "توجيه المشاريع ومراقبتها: توجيه المشروع، ورقابة المشروع، والتعامل مع الانحرافات عن الخطة، وقياس التقدم، وإعداد التقارير (ساعة واحدة).",
+    },
+    tags: ["Project Management", "Project Controlling"],
+  },
+  {
     id: "cert-projektmanagement-kosten-nutzen",
     company: "LinkedIn Learning",
     role: {
