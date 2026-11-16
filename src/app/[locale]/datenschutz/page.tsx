@@ -59,8 +59,7 @@ export default async function DatenschutzPage({
             gibst und jederzeit über „Datenschutzeinstellungen“ unten auf jeder Seite ändern kannst.
           </li>
           <li>
-            Schriftarten sind über next/font lokal eingebunden, Bilder und Dateien liegen auf meinem eigenen
-            Server. Von Dritten wird nur der Code von Google AdSense geladen.
+            Schriftarten, Bilder und Dateien liegen auf meinem eigenen Server. Von Dritten wird nur der Code von Google AdSense geladen.
           </li>
           <li>Kontakt ist ausschließlich per E-Mail möglich.</li>
         </ul>

@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Syne, DM_Sans, Space_Mono, Noto_Sans_Arabic } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import Script from "next/script";
+import { preload } from "react-dom";
 import AdSenseLoader from "@/components/ui/AdSenseLoader";
 import ConsentDiagnose from "@/components/ui/ConsentDiagnose";
 import MotionProvider from "@/components/ui/MotionProvider";
 import { ADSENSE_META } from "@/lib/seo";
+import "../fonts.css";
 import "../globals.css";
 
 // Reichweitenmessung: selbst gehostetes Umami (Teil 2 der Analyse-Spec), cookie-frei. SRI-Hash zur festgelegten
@@ -15,33 +16,16 @@ const UMAMI_SCRIPT_SRC = "https://analytics.omarfourati.de/s.js";
 const UMAMI_SCRIPT_INTEGRITY = "sha384-Q7LWJ0d79x9/eb2UnZhltUIhfCeHTL11GIX5RfQt0vpmPNfpEhfUDURwgKBLYmg7";
 const UMAMI_WEBSITE_ID = "e1020630-355a-4920-8df0-9c792bef05b1";
 
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  display: "swap",
-});
-
-const syne = Syne({
-  variable: "--font-syne",
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  display: "swap",
-});
-
-const spaceMono = Space_Mono({
-  variable: "--font-space-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-});
-
-const notoArabic = Noto_Sans_Arabic({
-  variable: "--font-noto-arabic",
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
+// Schriften liegen selbst gehostet unter public/fonts (Regeln in ../fonts.css). Vorher kamen sie über
+// next/font/google, das sie bei jedem Build von Google lud – das ließ den CI-Build sporadisch scheitern.
+// Vorgeladen werden dieselben Dateien wie zuvor bei next/font (die Latin-Teile), Arabisch nur auf /ar.
+const PRELOAD_FONTS = [
+  "/fonts/dm-sans-latin.5c285b27.woff2",
+  "/fonts/syne-latin.0c795a28.woff2",
+  "/fonts/space-mono-latin-400.dc0d9adb.woff2",
+  "/fonts/space-mono-latin-700.8d05cfa5.woff2",
+];
+const ARABIC_PRELOAD_FONT = "/fonts/noto-sans-arabic-arabic.3fd1b3ed.woff2";
 
 const BASE_URL = "https://omarfourati.de";
 
@@ -236,8 +220,11 @@ export default async function LocaleLayout({
   const messages = await getMessages();
   const t = await getTranslations({ locale, namespace: "common" });
   const isRTL = locale === "ar";
+  for (const href of isRTL ? [...PRELOAD_FONTS, ARABIC_PRELOAD_FONT] : PRELOAD_FONTS) {
+    preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  }
   return (
-    <html lang={locale} dir={isRTL ? "rtl" : "ltr"} className={`${dmSans.variable} ${syne.variable} ${spaceMono.variable} ${notoArabic.variable}`}>
+    <html lang={locale} dir={isRTL ? "rtl" : "ltr"}>
       <head>
         <StructuredData locale={locale} />
       </head>
