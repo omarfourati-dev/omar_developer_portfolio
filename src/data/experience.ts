@@ -172,6 +172,26 @@ export const certificates: ExperienceEntry[] = [
     tags: ["Cybersecurity", "Microsoft Security", "Cloud Security", "GRC"],
   },
   {
+    id: "cert-projektmanagement-abschluss",
+    company: "LinkedIn Learning",
+    role: {
+      de: "Projektmanagement: Projektabschluss",
+      en: "Projektmanagement: Projektabschluss",
+      fr: "Projektmanagement: Projektabschluss",
+      ar: "Projektmanagement: Projektabschluss",
+    },
+    period: "2026",
+    type: "certificate",
+    verifyUrl: "https://www.linkedin.com/learning/certificates/470a6b08e93751ab36bb87a8963cf916b429585ba383739552f3a7dc1a471b47/",
+    description: {
+      de: "Projekte sauber abschließen: Abschlussbericht, Nachkalkulation, Abnahme und Übergabe, Projektabbruch, Auflösung des Teams sowie Wissensmanagement mit Lessons Learned, Retrospektive und Projektdokumentation (45 Min.).",
+      en: "Closing projects properly: final report, post-calculation, acceptance and handover, project termination, releasing the team, and knowledge management with lessons learned, retrospectives and project documentation (45 min).",
+      fr: "Bien clôturer un projet : rapport final, post-calcul, réception et remise, arrêt de projet, dissolution de l’équipe et gestion des connaissances avec retours d’expérience, rétrospective et documentation de projet (45 min).",
+      ar: "إغلاق المشاريع بشكل صحيح: التقرير الختامي، والحساب اللاحق للتكاليف، والقبول والتسليم، وإيقاف المشروع، وحل الفريق، وإدارة المعرفة من خلال الدروس المستفادة والمراجعة الختامية وتوثيق المشروع (45 دقيقة).",
+    },
+    tags: ["Project Management", "Knowledge Management"],
+  },
+  {
     id: "cert-projektmanagement-steuerung",
     company: "LinkedIn Learning",
     role: {
