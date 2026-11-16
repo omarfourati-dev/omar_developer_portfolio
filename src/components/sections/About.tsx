@@ -58,6 +58,7 @@ const CERTIFICATE_DOWNLOADS = [
   { href: "/Zertifikat-Projektmanagement-Kosten-Nutzen.pdf", labelKey: "download_projektmanagement_kosten" },
   { href: "/Zertifikat-Projektmanagement-Steuerung.pdf", labelKey: "download_projektmanagement_steuerung" },
   { href: "/Zertifikat-Projektmanagement-Abschluss.pdf", labelKey: "download_projektmanagement_abschluss" },
+  { href: "/Zertifikat-Microsoft-Projektmanagement.pdf", labelKey: "download_microsoft_projektmanagement" },
 ] as const;
 
 export default function About() {
