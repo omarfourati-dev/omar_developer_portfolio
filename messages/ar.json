@@ -46,6 +46,11 @@
     "download_einfuehrung_projektmanagement": "شهادة إدارة المشاريع (مقدمة)",
     "download_projektmanagement_initiierung": "شهادة إدارة المشاريع (البدء والإعداد)",
     "download_projektmanagement_planung": "شهادة إدارة المشاريع (التخطيط والهيكلة)",
+    "download_projektmanagement_team": "شهادة إدارة المشاريع (الفريق والقيادة)",
+    "download_projektmanagement_kommunikation": "شهادة إدارة المشاريع (التواصل)",
+    "download_projektmanagement_qualitaet": "شهادة إدارة المشاريع (الجودة)",
+    "download_microsoft_cybersicherheit": "شهادة الأمن السيبراني من Microsoft",
+    "download_projektmanagement_kosten": "شهادة إدارة المشاريع (التكاليف والفوائد)",
     "native_level": "اللغة الأم",
     "interests_list": ["رياضة", "سفر", "أفلام", "طبخ", "ألعاب فيديو", "ورق اللعب"]
   },

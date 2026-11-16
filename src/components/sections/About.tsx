@@ -37,6 +37,27 @@ const languageList = [
   { flag: "🇸🇦", name: "العربية", level: null },
 ];
 
+const CERTIFICATE_DOWNLOADS = [
+  { href: "/Zertifikat-Django-REST-API.pdf", labelKey: "download_certificate" },
+  { href: "/Zertifikat-Stressmanagement.pdf", labelKey: "download_stressmanagement" },
+  { href: "/Zertifikat-Java-AI.pdf", labelKey: "download_java_ai" },
+  { href: "/Zertifikat-React-Ecommerce.pdf", labelKey: "download_react" },
+  { href: "/Zertifikat-Cyber-Security.pdf", labelKey: "download_cyber_security" },
+  { href: "/Zertifikat-Unity-Physics.pdf", labelKey: "download_unity_physics" },
+  { href: "/Zertifikat-AI-SEO.pdf", labelKey: "download_ai_seo" },
+  { href: "/Zertifikat-React-Complete.pdf", labelKey: "download_react_complete" },
+  { href: "/Zertifikat-DevOps-AI.pdf", labelKey: "download_devops_ai" },
+  { href: "/Zertifikat-Projektmanagement.pdf", labelKey: "download_projektmanagement" },
+  { href: "/Zertifikat-Einfuehrung-Projektmanagement.pdf", labelKey: "download_einfuehrung_projektmanagement" },
+  { href: "/Zertifikat-Projektmanagement-Initiierung.pdf", labelKey: "download_projektmanagement_initiierung" },
+  { href: "/Zertifikat-Projektmanagement-Planung.pdf", labelKey: "download_projektmanagement_planung" },
+  { href: "/Zertifikat-Projektmanagement-Team-Fuehrung.pdf", labelKey: "download_projektmanagement_team" },
+  { href: "/Zertifikat-Projektmanagement-Kommunikation.pdf", labelKey: "download_projektmanagement_kommunikation" },
+  { href: "/Zertifikat-Projektmanagement-Qualitaet.pdf", labelKey: "download_projektmanagement_qualitaet" },
+  { href: "/Zertifikat-Microsoft-Cybersicherheit.pdf", labelKey: "download_microsoft_cybersicherheit" },
+  { href: "/Zertifikat-Projektmanagement-Kosten-Nutzen.pdf", labelKey: "download_projektmanagement_kosten" },
+] as const;
+
 export default function About() {
   const t = useTranslations("about");
   const locale = useLocale();
@@ -298,253 +319,28 @@ export default function About() {
                 </svg>
                 {t("download_cover_letter")}
               </a>
-              <a
-                href="/Zertifikat-Django-REST-API.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_certificate")}
-              </a>
-              <a
-                href="/Zertifikat-Stressmanagement.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_stressmanagement")}
-              </a>
-              <a
-                href="/Zertifikat-Java-AI.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_java_ai")}
-              </a>
-              <a
-                href="/Zertifikat-React-Ecommerce.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_react")}
-              </a>
-              <a
-                href="/Zertifikat-Cyber-Security.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_cyber_security")}
-              </a>
-              <a
-                href="/Zertifikat-Unity-Physics.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_unity_physics")}
-              </a>
-              <a
-                href="/Zertifikat-AI-SEO.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_ai_seo")}
-              </a>
-              <a
-                href="/Zertifikat-React-Complete.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_react_complete")}
-              </a>
-              <a
-                href="/Zertifikat-DevOps-AI.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_devops_ai")}
-              </a>
-              <a
-                href="/Zertifikat-Projektmanagement.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_projektmanagement")}
-              </a>
-              <a
-                href="/Zertifikat-Einfuehrung-Projektmanagement.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_einfuehrung_projektmanagement")}
-              </a>
-              <a
-                href="/Zertifikat-Projektmanagement-Initiierung.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_projektmanagement_initiierung")}
-              </a>
-              <a
-                href="/Zertifikat-Projektmanagement-Planung.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
-                style={{
-                  backgroundColor: "rgba(201,168,76,0.1)",
-                  border: "1px solid rgba(201,168,76,0.35)",
-                  color: "#C9A84C",
-                  fontFamily: "var(--font-syne)",
-                }}
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                {t("download_projektmanagement_planung")}
-              </a>
+              {CERTIFICATE_DOWNLOADS.map(({ href, labelKey }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(201,168,76,0.2)]"
+                  style={{
+                    backgroundColor: "rgba(201,168,76,0.1)",
+                    border: "1px solid rgba(201,168,76,0.35)",
+                    color: "#C9A84C",
+                    fontFamily: "var(--font-syne)",
+                  }}
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  {t(labelKey)}
+                </a>
+              ))}
             </ScrollReveal>
           </div>
 

@@ -46,6 +46,11 @@
     "download_einfuehrung_projektmanagement": "Certificat Gestion de projet (introduction)",
     "download_projektmanagement_initiierung": "Certificat Gestion de projet (lancement)",
     "download_projektmanagement_planung": "Certificat Gestion de projet (planification)",
+    "download_projektmanagement_team": "Certificat Gestion de projet (équipe et leadership)",
+    "download_projektmanagement_kommunikation": "Certificat Gestion de projet (communication)",
+    "download_projektmanagement_qualitaet": "Certificat Gestion de projet (qualité)",
+    "download_microsoft_cybersicherheit": "Certificat Cybersécurité Microsoft",
+    "download_projektmanagement_kosten": "Certificat Gestion de projet (coûts et bénéfices)",
     "native_level": "Langue maternelle",
     "interests_list": ["Sport", "Voyages", "Films", "Cuisine", "Jeux vidéo", "Cartes"]
   },

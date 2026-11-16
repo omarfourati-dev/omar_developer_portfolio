@@ -46,6 +46,11 @@
     "download_einfuehrung_projektmanagement": "Project Management Certificate (Introduction)",
     "download_projektmanagement_initiierung": "Project Management Certificate (Initiation)",
     "download_projektmanagement_planung": "Project Management Certificate (Planning)",
+    "download_projektmanagement_team": "Project Management Certificate (Team & Leadership)",
+    "download_projektmanagement_kommunikation": "Project Management Certificate (Communication)",
+    "download_projektmanagement_qualitaet": "Project Management Certificate (Quality)",
+    "download_microsoft_cybersicherheit": "Microsoft Cybersecurity Certificate",
+    "download_projektmanagement_kosten": "Project Management Certificate (Costs & Benefits)",
     "native_level": "Native",
     "interests_list": ["Sports", "Travel", "Movies", "Cooking", "Video Games", "Cards"]
   },
