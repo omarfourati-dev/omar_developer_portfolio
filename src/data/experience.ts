@@ -162,6 +162,7 @@ export const certificates: ExperienceEntry[] = [
     },
     period: "2026",
     type: "certificate",
+    verifyUrl: "https://www.linkedin.com/learning/certificates/dff8147cffa188fc0e765c90908da8ba401d7f7c6934d5ba442c0672d0cc478d/",
     description: {
       de: "Career Essentials Certificate von Microsoft und LinkedIn mit bestandenem Abschlusstest: 13 Kurse von Projektplanung, Kosten, Qualität und Kommunikation bis zu den Projektmanagement-Werkzeugen in Microsoft 365 (13 Std. 9 Min.).",
       en: "Career Essentials Certificate by Microsoft and LinkedIn with a passed final exam: 13 courses from project planning, costs, quality and communication to the project management tools in Microsoft 365 (13 h 9 min).",
@@ -181,6 +182,7 @@ export const certificates: ExperienceEntry[] = [
     },
     period: "2026",
     type: "certificate",
+    verifyUrl: "https://www.linkedin.com/learning/certificates/5ebfceb64bfb6b256fff9965b29fa7ede291c70d5e8b7ce8cf86a7cddd3d4785/",
     description: {
       de: "Alle 13 Kurse der Projektmanagement-Reihe: alle Projektphasen von der Initiierung bis zum Abschluss, agiles und klassisches Vorgehen (PMBOK, ICB, PRINCE2, Scrum), Risiko, Krisen und Werkzeuge (12 Std. 19 Min.).",
       en: "All 13 courses of the project management series: every project phase from initiation to closure, agile and classic approaches (PMBOK, ICB, PRINCE2, Scrum), risk, crises and tools (12 h 19 min).",
