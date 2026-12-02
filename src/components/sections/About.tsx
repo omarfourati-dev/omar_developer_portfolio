@@ -59,6 +59,7 @@ const CERTIFICATE_DOWNLOADS = [
   { href: "/Zertifikat-Projektmanagement-Steuerung.pdf", labelKey: "download_projektmanagement_steuerung" },
   { href: "/Zertifikat-Projektmanagement-Abschluss.pdf", labelKey: "download_projektmanagement_abschluss" },
   { href: "/Zertifikat-Microsoft-Projektmanagement.pdf", labelKey: "download_microsoft_projektmanagement" },
+  { href: "/Zertifikat-Microsoft-Generative-KI.pdf", labelKey: "download_microsoft_generative_ki" },
 ] as const;
 
 export default function About() {

@@ -152,6 +152,26 @@ export const volunteering: ExperienceEntry[] = [
 
 export const certificates: ExperienceEntry[] = [
   {
+    id: "lernpfad-microsoft-generative-ki",
+    company: "Microsoft & LinkedIn Learning",
+    role: {
+      de: "Produktivität mit generativer KI (Lernpfad)",
+      en: "Boost Your Productivity with Generative AI (Learning Path)",
+      fr: "Productivité avec l’IA générative (parcours)",
+      ar: "رفع الإنتاجية بالذكاء الاصطناعي التوليدي (مسار تعليمي)",
+    },
+    period: "2026",
+    type: "certificate",
+    verifyUrl: "https://www.linkedin.com/learning/certificates/2b76c7f2de26cffd992a060f6c2fa75fe792b730dc67c957e62de3a4b593cd89/",
+    description: {
+      de: "Lernpfad von Microsoft und LinkedIn mit 5 Kursen: Prompts für Microsoft 365 Copilot, KI-Produktivität im Arbeitsalltag, generative KI im Kreativprozess, Copilot in PowerPoint und KI-gestützte Datenanalyse mit Copilot in Excel (3 Std. 55 Min.).",
+      en: "Learning path by Microsoft and LinkedIn with 5 courses: prompting Microsoft 365 Copilot, AI productivity at work, generative AI in the creative process, Copilot in PowerPoint, and AI-assisted data analysis with Copilot in Excel (3 h 55 min).",
+      fr: "Parcours de Microsoft et LinkedIn en 5 cours : prompts pour Microsoft 365 Copilot, productivité avec l’IA au travail, IA générative dans le processus créatif, Copilot dans PowerPoint et analyse de données assistée par Copilot dans Excel (3 h 55 min).",
+      ar: "مسار تعليمي من Microsoft و LinkedIn يضم 5 دورات: كتابة الأوامر لـ Microsoft 365 Copilot، والإنتاجية بالذكاء الاصطناعي في العمل، والذكاء الاصطناعي التوليدي في العملية الإبداعية، و Copilot في PowerPoint، وتحليل البيانات بمساعدة Copilot في Excel (3 ساعات و55 دقيقة).",
+    },
+    tags: ["Generative AI", "Microsoft Copilot", "Prompt Engineering"],
+  },
+  {
     id: "cert-microsoft-projektmanagement",
     company: "Microsoft & LinkedIn Learning",
     role: {
