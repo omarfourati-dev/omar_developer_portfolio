@@ -35,7 +35,7 @@ export default async function ImpressumPage({
         <address>
           Omar Fourati
           <br />
-          Am Sandberg 28
+          Franz-Schubert-Straße 66
           <br />
           51643 Gummersbach
           <br />

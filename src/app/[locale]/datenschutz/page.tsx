@@ -34,12 +34,12 @@ export default async function DatenschutzPage({
       locale={locale}
       backLabel={t("back")}
       title="Datenschutzerklärung"
-      updated="Stand: 23. Oktober 2026"
+      updated="Stand: 11. Dezember 2026"
     >
       <section>
         <h2>1. Verantwortlicher</h2>
         <address>
-          Omar Fourati, Am Sandberg 28, 51643 Gummersbach, Deutschland
+          Omar Fourati, Franz-Schubert-Straße 66, 51643 Gummersbach, Deutschland
           <br />
           E-Mail: <a href="mailto:info@omarfourati.de">info@omarfourati.de</a>
         </address>
