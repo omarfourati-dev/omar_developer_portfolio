@@ -33,7 +33,7 @@ const metaByLocale: Record<string, { title: string; description: string; keyword
   de: {
     title: "Omar Fourati — Full-Stack Developer | Gummersbach",
     description:
-      "Full-Stack Developer aus Gummersbach: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot und KI-Integrationen mit OpenAI und Claude. Offen für eine neue Festanstellung – remote oder in München.",
+      "Full-Stack Developer aus Gummersbach: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot und KI-Integrationen mit OpenAI und Claude. Offen für eine neue Festanstellung – vollständig remote.",
     keywords: [
       "Full-Stack Developer",
       "Full-Stack Entwickler Remote",
@@ -44,7 +44,7 @@ const metaByLocale: Record<string, { title: string; description: string; keyword
       "LLM Integration Developer",
       "Agentic Coding",
       "Softwareentwickler NRW",
-      "Softwareentwickler München",
+      "Remote Softwareentwickler",
       "Backend Entwickler Python",
       "Omar Fourati",
     ],
@@ -52,7 +52,7 @@ const metaByLocale: Record<string, { title: string; description: string; keyword
   en: {
     title: "Omar Fourati — Full-Stack Developer | Gummersbach, Germany",
     description:
-      "Full-Stack Developer in Germany: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot and LLM integrations with OpenAI and Claude. Open to a new full-time role – remote or in Munich.",
+      "Full-Stack Developer in Germany: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot and LLM integrations with OpenAI and Claude. Open to a new full-time role – fully remote.",
     keywords: [
       "Full-Stack Developer Germany",
       "Remote Full-Stack Developer",
@@ -63,14 +63,14 @@ const metaByLocale: Record<string, { title: string; description: string; keyword
       "LLM Developer Germany",
       "Agentic Coding",
       "Backend Developer Python",
-      "Software Engineer Munich",
+      "Remote Software Engineer Germany",
       "Omar Fourati",
     ],
   },
   fr: {
     title: "Omar Fourati — Développeur Full-Stack | Gummersbach, Allemagne",
     description:
-      "Développeur Full-Stack en Allemagne : Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot et intégrations LLM avec OpenAI et Claude. Ouvert à un nouveau poste en CDI – à distance ou à Munich.",
+      "Développeur Full-Stack en Allemagne : Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot et intégrations LLM avec OpenAI et Claude. Ouvert à un nouveau poste en CDI – en télétravail complet.",
     keywords: [
       "Développeur Full-Stack Allemagne",
       "Développeur Full-Stack à distance",
@@ -84,7 +84,7 @@ const metaByLocale: Record<string, { title: string; description: string; keyword
   ar: {
     title: "Omar Fourati — Full-Stack Developer | Gummersbach",
     description:
-      "Full-Stack Developer in Germany: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot and LLM integrations. Open to a new full-time role – remote or in Munich.",
+      "Full-Stack Developer in Germany: Python, FastAPI, Vue 3, TypeScript, Java/Spring Boot and LLM integrations. Open to a new full-time role – fully remote.",
     keywords: [
       "Full-Stack Developer Germany",
       "Python FastAPI Developer",
