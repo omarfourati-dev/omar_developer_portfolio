@@ -108,7 +108,7 @@
   /* ── MAIN (einspaltig) ─────────────────────────────── */
   .main { background: var(--white); padding: 5mm 20mm 0 25mm; flex: 1; }
 
-  .section { margin-bottom: 4mm; }
+  .section { margin-bottom: 3.4mm; }
   .section:last-child { margin-bottom: 0; }
 
   .section-title {
@@ -133,7 +133,7 @@
     grid-template-columns: 33mm 1fr;
     column-gap: 3.5mm;
     break-inside: avoid;
-    margin-bottom: 1.6mm;
+    margin-bottom: 1.3mm;
   }
   .entry:last-child { margin-bottom: 0; }
   .entry:has(> .entry-line) { margin-bottom: 0.3mm; }
@@ -163,6 +163,23 @@
   }
 
   .profile-text { font-size: 8.5pt; color: var(--muted); line-height: 1.45; }
+  .profile-text + .profile-text { margin-top: 1.2mm; }
+
+  /* ── ZEITLEISTE (Werdegang auf einen Blick) ────────── */
+  .timeline { display: grid; grid-template-columns: repeat(7, 1fr); column-gap: 2mm; margin-top: 3mm; break-inside: avoid; }
+  .tl-item { border-top: 2px solid var(--rule); padding-top: 0; }
+  .tl-item::before {
+    content: '';
+    display: block;
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--accent);
+    margin: -5.5px 0 1.5mm 0;
+  }
+  .tl-item.now::before { background: var(--accent); }
+  .tl-year { font-size: 8.5pt; font-weight: 700; color: var(--accent); line-height: 1.2; }
+  .tl-text { font-size: 7.5pt; color: var(--muted); line-height: 1.3; margin-top: 0.5mm; }
 
   .entry-bullets { list-style: none; margin-top: 1px; }
   .entry-bullets li {
@@ -224,7 +241,7 @@
   <!-- HEADER -->
   <header class="header">
     <div class="header-left">
-      <div class="header-role">Full-Stack Developer</div>
+      <div class="header-role">Full-Stack Developer · Python &amp; Vue · KI</div>
       <h1>Omar Fourati</h1>
       <div class="contact-row">
         <span class="contact-item">
@@ -270,8 +287,22 @@
   <main class="main">
 
     <section class="section">
-      <div class="section-title"><span>Profil</span></div>
-      <p class="profile-text">Full-Stack Developer bei der KERAVONOS GmbH – seit 10/2025 in Vollzeit, davor 2,5 Jahre als Werkstudent im selben Team. Schwerpunkt: Python/FastAPI, Vue&nbsp;3/TypeScript, Java/Spring Boot und LLM-Integration (OpenAI, Claude, Gemini). Intensive Arbeit mit Agentic Coding (Claude Code), abgesichert durch Code-Review und automatisierte Tests. Offen für Remote-Stellen und Positionen in München.</p>
+      <div class="section-title"><span>Über mich</span></div>
+      <p class="profile-text">Mein Weg in die IT war kein gerader: Abitur in Tunesien, 2018 Neustart in Deutschland, Deutsch bis C1 gelernt, Informatik an der TH Köln studiert. Nebenher war ich in der Nachbarschaftshilfe aktiv und habe in der Gastronomie gearbeitet – dort habe ich gelernt, mit Menschen umzugehen, im Team unter Druck zu arbeiten und zuverlässig zu sein. Privat treibe ich Sport, reise und koche gern und mag Filme, Video- und Kartenspiele.</p>
+      <p class="profile-text">Heute bin ich Full-Stack Developer bei der KERAVONOS GmbH (seit 10/2025 in Vollzeit, davor 2,5 Jahre Werkstudent) und setze dort auch Kundenprojekte für die ABUS Kransysteme GmbH eigenständig um. Ich arbeite fleißig, kreativ und lösungsorientiert und baue privat eigene Produkte von der Idee bis zum Livebetrieb. Schwerpunkt: Python/FastAPI, Vue&nbsp;3/TypeScript und KI-Integration. Offen für Remote-Stellen und München.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><span>Werdegang auf einen Blick</span></div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-year">2017</div><div class="tl-text">Abitur in Sfax (Tunesien)</div></div>
+        <div class="tl-item"><div class="tl-year">2018</div><div class="tl-text">Neustart in Deutschland (Heidelberg)</div></div>
+        <div class="tl-item"><div class="tl-year">2020</div><div class="tl-text">Studium Informatik, TH Köln</div></div>
+        <div class="tl-item"><div class="tl-year">2021</div><div class="tl-text">Nebenjob bei Dunkin’ Donuts</div></div>
+        <div class="tl-item"><div class="tl-year">2023</div><div class="tl-text">Werkstudent bei KERAVONOS, Kellner</div></div>
+        <div class="tl-item"><div class="tl-year">2025</div><div class="tl-text">B.Sc. Informatik, Developer in Vollzeit</div></div>
+        <div class="tl-item now"><div class="tl-year">2026</div><div class="tl-text">Eigene KI-Produkte live</div></div>
+      </div>
     </section>
 
     <section class="section">
@@ -322,6 +353,34 @@
         <div class="entry-body entry-line">
           <div class="entry-title">Freiwilliges Praktikum Softwareentwicklung</div>
           <div class="entry-org">KERAVONOS GmbH</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><span>Nebenjobs &amp; Ehrenamt</span></div>
+
+      <div class="entry">
+        <div class="entry-date">2023 – 2024</div>
+        <div class="entry-body entry-line">
+          <div class="entry-title">Kellner (Nebenjob)</div>
+          <div class="entry-org">Gastronomie</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">2021 – 2023</div>
+        <div class="entry-body entry-line">
+          <div class="entry-title">Servicemitarbeiter (Nebenjob)</div>
+          <div class="entry-org">Shahia Food GmbH · Dunkin’ Donuts</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">2018 – 2020</div>
+        <div class="entry-body entry-line">
+          <div class="entry-title">Freiwillige Nachbarschaftshilfe (Ehrenamt)</div>
+          <div class="entry-org">Heidelberg</div>
         </div>
       </div>
     </section>
@@ -469,7 +528,6 @@
         <div class="entry-body">
           <div class="entry-title">B.Sc. Informatik</div>
           <div class="entry-org">TH Köln, Campus Gummersbach</div>
-          <div class="entry-note">Softwareentwicklung, Algorithmen, KI-Systeme</div>
         </div>
       </div>
 
@@ -478,7 +536,6 @@
         <div class="entry-body">
           <div class="entry-title">DSH-Prüfung, Note 2</div>
           <div class="entry-org">F+U Academy Heidelberg / TH Köln</div>
-          <div class="entry-note">Deutsche Sprachprüfung für den Hochschulzugang</div>
         </div>
       </div>
 
@@ -519,98 +576,18 @@
       </div>
 
       <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Decoding DevOps – From Basics to Advanced Projects with AI</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">React – Complete Developer Course with Hands-On Projects</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Artificial Intelligence in SEO (Extreme Edition)</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Physics For Unity 6.2 &amp; C#</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">The Complete Cyber Security Course: Network Security!</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Build a Custom E-Commerce Site in React + JavaScript Basics</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Learn Java and Artificial Intelligence Programming Tools</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2023</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Build a Backend REST API with Python &amp; Django</div>
-          <div class="entry-org">Udemy</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2023</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">JavaScript: From Zero to Expert</div>
-          <div class="entry-org">Udemy</div>
+        <div class="entry-date">2021 – 2026</div>
+        <div class="entry-body">
+          <div class="entry-title">10 Udemy-Kurse</div>
+          <div class="entry-note">Decoding DevOps with AI · React Complete Developer Course · React E-Commerce · Java &amp; AI Programming · Cyber Security: Network Security · AI in SEO · Physics for Unity 6.2 &amp; C# · Python &amp; Django REST API · JavaScript: From Zero to Expert · Python: Complete Pro Bootcamp</div>
         </div>
       </div>
 
       <div class="entry">
         <div class="entry-date">2022 – 2023</div>
         <div class="entry-body entry-line">
-          <div class="entry-title">Software-Qualitätssicherung</div>
+          <div class="entry-title">Software-Qualitätssicherung · Stressmanagement</div>
           <div class="entry-org">German Testing Board / TH Köln</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2022 – 2023</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Stressmanagement &amp; Persönlichkeitsentwicklung</div>
-          <div class="entry-org">TH Köln</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2021 – 2023</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Python: Complete Pro Bootcamp</div>
-          <div class="entry-org">Udemy</div>
         </div>
       </div>
     </section>
@@ -645,20 +622,6 @@
         <span class="tag">Grafana</span>
       </div>
     </section>
-
-    <div class="section two-col">
-      <section>
-        <div class="section-title"><span>Ehrenamt</span></div>
-        <div class="inline-list"><span style="white-space: normal"><strong>Freiwillige Nachbarschaftshilfe</strong> — Heidelberg, 2018 – 2020</span></div>
-      </section>
-      <section>
-        <div class="section-title"><span>Interessen</span></div>
-        <div class="inline-list">
-          <span>Sport</span><span>Reisen</span><span>Filme</span><span>Kochen</span><span>Videogames</span><span>Kartenspiele</span>
-        </div>
-      </section>
-    </div>
-
   </main>
 
 </div>
