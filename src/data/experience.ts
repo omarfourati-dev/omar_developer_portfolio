@@ -131,6 +131,60 @@ export const education: ExperienceEntry[] = [
 
 export const volunteering: ExperienceEntry[] = [
   {
+    id: "kellner-kunstwerk",
+    company: "Kunstwerk, Gummersbach",
+    role: {
+      de: "Kellner (Nebenjob)",
+      en: "Waiter (part-time)",
+      fr: "Serveur (job étudiant)",
+      ar: "نادل (عمل جانبي)",
+    },
+    period: "2023 – 2024",
+    type: "work",
+    description: {
+      de: "Gäste betreut und im Service-Team gearbeitet, parallel zu Studium und Werkstudentenstelle.",
+      en: "Looked after guests as part of the service team, alongside university and my working-student job.",
+      fr: "Accueil et service des clients en équipe, en parallèle des études et du poste d’étudiant salarié.",
+      ar: "خدمة الضيوف ضمن فريق الخدمة، إلى جانب الدراسة والعمل كطالب.",
+    },
+  },
+  {
+    id: "verkaeufer-dunkin",
+    company: "Shahia Food GmbH (Dunkin’ Donuts)",
+    role: {
+      de: "Verkäufer (Nebenjob)",
+      en: "Sales assistant (part-time)",
+      fr: "Vendeur (job étudiant)",
+      ar: "بائع (عمل جانبي)",
+    },
+    period: "2021 – 2023",
+    type: "work",
+    description: {
+      de: "Verkauf und Kundenservice neben dem Informatikstudium.",
+      en: "Sales and customer service alongside my computer science degree.",
+      fr: "Vente et service client en parallèle des études d’informatique.",
+      ar: "البيع وخدمة الزبائن إلى جانب دراسة علوم الحاسوب.",
+    },
+  },
+  {
+    id: "hotels-berlin",
+    company: "Berlin Marriott Hotel · The Ritz-Carlton, Berlin",
+    role: {
+      de: "Kellner & Rezeption (Nebenjob)",
+      en: "Waiter & reception (part-time)",
+      fr: "Serveur et réception (job étudiant)",
+      ar: "نادل واستقبال (عمل جانبي)",
+    },
+    period: "2020 – 2021",
+    type: "work",
+    description: {
+      de: "Service im Restaurant und an der Rezeption zweier Berliner Hotels.",
+      en: "Restaurant service and front desk at two Berlin hotels.",
+      fr: "Service en salle et réception dans deux hôtels berlinois.",
+      ar: "الخدمة في المطعم والاستقبال في فندقين في برلين.",
+    },
+  },
+  {
     id: "nachbarschaftshilfe-heidelberg",
     company: "Ökumenische Nachbarschaftshilfe mit Sozialdienst, Heidelberg",
     role: {

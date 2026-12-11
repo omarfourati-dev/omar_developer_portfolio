@@ -200,6 +200,7 @@
   .g-bar.own { background: #2E75B6; }
   .g-bar.edu { background: #5B7FA6; }
   .g-bar.job { background: #A9BCD2; color: var(--ink); }
+  .g-bar.vis { background: #D3DDE8; }
   .g-bar.vol { background: #D3DDE8; color: var(--ink); }
   .g-years { display: grid; grid-template-columns: repeat(14, 1fr); font-size: 6.3pt; color: var(--subtle); font-variant-numeric: tabular-nums; }
   .g-years span { padding-inline-start: 0.6mm; }
@@ -224,6 +225,8 @@
   /* ── CHIPS & LISTEN ────────────────────────────────── */
   .tag-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; align-items: center; }
   .section > .tag-row { margin-top: 0; }
+  .section > .tag-row + .tag-row { margin-top: 3px; }
+  .section > .tag-row > .tag-label { min-width: 19mm; }
   .tag-label {
     font-size: 7.5pt;
     font-weight: 600;
@@ -325,7 +328,7 @@
 
     <section class="section">
       <div class="section-title"><span>نبذة عني</span></div>
-      <p class="profile-text">لم يكن طريقي إلى البرمجة مستقيمًا: البكالوريا في تونس، ثم بداية جديدة في ألمانيا عام <bdi>2018</bdi>، تعلّمت الألمانية حتى مستوى <bdi>C1</bdi> ودرست علوم الحاسوب في <bdi>TH Köln</bdi>. وإلى جانب ذلك تطوّعت في مساعدة الجيران وعملت في الفنادق وقطاع المطاعم، حيث تعلّمت التعامل مع الناس والعمل ضمن فريق تحت الضغط والالتزام بالمسؤولية. هواياتي: الرياضة والسفر والطبخ والأفلام وألعاب الفيديو والورق.</p>
+      <p class="profile-text">لم يكن طريقي إلى البرمجة مستقيمًا: البكالوريا في تونس، ثم طلب تأشيرة الدراسة، ثم بداية جديدة في ألمانيا عام <bdi>2018</bdi>، تعلّمت الألمانية حتى مستوى <bdi>C1</bdi> ودرست علوم الحاسوب في <bdi>TH Köln</bdi>. وإلى جانب ذلك تطوّعت في مساعدة الجيران وعملت في فنادق برلين مثل <bdi>Ritz-Carlton</bdi> و<bdi>Marriott</bdi> وفي المطاعم، حيث تعلّمت التعامل مع الناس والعمل ضمن فريق تحت الضغط والالتزام بالمسؤولية. هواياتي: الرياضة والسفر والطبخ والأفلام وألعاب الفيديو والورق.</p>
       <p class="profile-text">أعمل اليوم مطوّر <bdi>Full-Stack</bdi> لدى <bdi>KERAVONOS GmbH</bdi> (بدوام كامل منذ <bdi>10/2025</bdi>، وقبلها عامان ونصف طالبًا عاملًا)، وأنفّذ هناك أيضًا مشاريع للعميل <bdi>ABUS Kransysteme GmbH</bdi> باستقلالية. أعمل بجدّ وإبداع وبتركيز على الحلول، وأبني في وقتي الخاص منتجاتي من الفكرة حتى التشغيل الفعلي. مجالات التركيز: <bdi>Python/FastAPI</bdi> و<bdi>Vue&nbsp;3/TypeScript</bdi> ودمج الذكاء الاصطناعي، مع عمل مكثّف بالبرمجة الوكيلية عبر <bdi>Claude Code</bdi> ومراجعة الكود والاختبارات. منفتح على العمل عن بُعد وعلى ميونخ.</p>
     </section>
 
@@ -334,7 +337,7 @@
       <div class="gantt">
         <div class="g-row"><div class="g-label">تطوير البرمجيات<br><small>3 سنوات و10 أشهر</small></div><div class="g-track"><span class="g-bar dev" style="grid-column: 41 / 42"></span><span class="g-bar dev" style="grid-column: 42 / 52">طالب عامل</span><span class="g-bar dev" style="grid-column: 52 / 57">دوام كامل</span></div></div>
         <div class="g-row"><div class="g-label">منتجاتي<br><small>10 مشاريع</small></div><div class="g-track"><span class="g-bar own" style="grid-column: 53 / 57"><bdi>AI</bdi></span></div></div>
-        <div class="g-row"><div class="g-label">الدراسة</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">البكالوريا، صفاقس</span><span class="g-bar edu" style="grid-column: 21 / 29">الألمانية <bdi>C1</bdi></span><span class="g-bar edu" style="grid-column: 32 / 52">بكالوريوس علوم الحاسوب · 5 سنوات</span></div></div>
+        <div class="g-row"><div class="g-label">الدراسة</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">البكالوريا، صفاقس</span><span class="g-bar vis" style="grid-column: 19 / 21"></span><span class="g-bar edu" style="grid-column: 21 / 29">الألمانية <bdi>C1</bdi></span><span class="g-bar edu" style="grid-column: 32 / 52">بكالوريوس علوم الحاسوب · 5 سنوات</span></div></div>
         <div class="g-row"><div class="g-label">أعمال جانبية<br><small>4 سنوات</small></div><div class="g-track"><span class="g-bar job" style="grid-column: 29 / 33">فندق</span><span class="g-bar job" style="grid-column: 33 / 41"><bdi>Dunkin’</bdi> سنتان</span><span class="g-bar job" style="grid-column: 41 / 45">نادل</span></div></div>
         <div class="g-row"><div class="g-label">عمل تطوعي<br><small>سنتان</small></div><div class="g-track"><span class="g-bar vol" style="grid-column: 21 / 29">هايدلبرغ</span></div></div>
         <div class="g-axis"><div></div><div class="g-years"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
@@ -352,7 +355,7 @@
           <ul class="entry-bullets">
             <li>تطبيقات ويب ومنصات ذكاء اصطناعي باستخدام <bdi>Vue&nbsp;3</bdi> و<bdi>FastAPI</bdi> و<bdi>PostgreSQL</bdi></li>
             <li><bdi>Pronto</bdi>: رصد إشارات الشراء بالذكاء الاصطناعي وكتابة نصوص بيعية مخصّصة (<bdi>OpenAI API</bdi>)</li>
-            <li>تطوير نظام الدردشة الداخلي الفوري للشركة</li>
+            <li>تطوير نظام الدردشة الداخلي الفوري الذي يستخدمه الفريق كله (10 أشخاص)</li>
             <li>مشاريع للعميل <bdi>ABUS Kransysteme GmbH</bdi></li>
           </ul>
           <div class="tag-row">
@@ -400,7 +403,7 @@
         <div class="entry-date">2023 – 2024</div>
         <div class="entry-body entry-line">
           <div class="entry-title">نادل (عمل جانبي)</div>
-          <div class="entry-org">قطاع المطاعم</div>
+          <div class="entry-org"><bdi>Kunstwerk · Gummersbach</bdi></div>
         </div>
       </div>
 
@@ -415,8 +418,8 @@
       <div class="entry">
         <div class="entry-date">2020 – 2021</div>
         <div class="entry-body entry-line">
-          <div class="entry-title">موظف خدمة: نادل واستقبال (عمل جانبي)</div>
-          <div class="entry-org">قطاع الفنادق</div>
+          <div class="entry-title">نادل واستقبال (عمل جانبي)</div>
+          <div class="entry-org"><bdi>Berlin Marriott · The Ritz-Carlton Berlin</bdi></div>
         </div>
       </div>
 
@@ -595,33 +598,10 @@
 
     <section class="section">
       <div class="section-title"><span>التقنيات</span></div>
-      <div class="tag-row">
-        <span class="tag">Python</span>
-        <span class="tag">FastAPI</span>
-        <span class="tag">Vue 3</span>
-        <span class="tag">TypeScript</span>
-        <span class="tag">PostgreSQL</span>
-        <span class="tag">Docker</span>
-        <span class="tag">OpenAI API</span>
-        <span class="tag">Claude API</span>
-        <span class="tag">React</span>
-        <span class="tag">Next.js</span>
-        <span class="tag">Java / Spring Boot</span>
-        <span class="tag">C# / .NET</span>
-        <span class="tag">WebGL</span>
-        <span class="tag">TensorFlow</span>
-        <span class="tag">PyTorch</span>
-        <span class="tag">LangChain</span>
-        <span class="tag">WebSockets</span>
-        <span class="tag">OAuth 2.0</span>
-        <span class="tag">GitHub Actions</span>
-        <span class="tag">Tailwind CSS</span>
-        <span class="tag">Nginx</span>
-        <span class="tag">Linux</span>
-        <span class="tag">Caddy</span>
-        <span class="tag">Prometheus</span>
-        <span class="tag">Grafana</span>
-      </div>
+      <div class="tag-row"><span class="tag-label">الأساس:</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">OpenAI API</span><span class="tag">Claude API</span></div>
+      <div class="tag-row"><span class="tag-label">أخرى:</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Java / Spring Boot</span><span class="tag">C# / .NET</span><span class="tag">Tailwind CSS</span><span class="tag">WebSockets</span><span class="tag">OAuth 2.0</span><span class="tag">WebGL</span></div>
+      <div class="tag-row"><span class="tag-label">تعلم الآلة:</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">LangChain</span></div>
+      <div class="tag-row"><span class="tag-label">التشغيل:</span><span class="tag">Linux</span><span class="tag">GitHub Actions</span><span class="tag">Nginx</span><span class="tag">Caddy</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
     </section>
 
 

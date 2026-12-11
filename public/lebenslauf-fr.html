@@ -200,6 +200,7 @@
   .g-bar.own { background: #2E75B6; }
   .g-bar.edu { background: #5B7FA6; }
   .g-bar.job { background: #A9BCD2; color: var(--ink); }
+  .g-bar.vis { background: #D3DDE8; }
   .g-bar.vol { background: #D3DDE8; color: var(--ink); }
   .g-years { display: grid; grid-template-columns: repeat(14, 1fr); font-size: 6.3pt; color: var(--subtle); font-variant-numeric: tabular-nums; }
   .g-years span { padding-inline-start: 0.6mm; }
@@ -224,6 +225,8 @@
   /* ── CHIPS & LISTEN ────────────────────────────────── */
   .tag-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; align-items: center; }
   .section > .tag-row { margin-top: 0; }
+  .section > .tag-row + .tag-row { margin-top: 3px; }
+  .section > .tag-row > .tag-label { min-width: 19mm; }
   .tag-label {
     font-size: 7.5pt;
     font-weight: 600;
@@ -315,7 +318,7 @@
 
     <section class="section">
       <div class="section-title"><span>À propos de moi</span></div>
-      <p class="profile-text">Mon parcours vers l’informatique n’a pas été linéaire&nbsp;: baccalauréat en Tunisie, nouveau départ en Allemagne en 2018, allemand appris jusqu’au niveau C1, études d’informatique à la TH Köln. En parallèle, j’ai fait du bénévolat dans l’aide de voisinage et travaillé dans l’hôtellerie et la restauration – j’y ai appris le contact client, le travail en équipe sous pression et la fiabilité. Loisirs&nbsp;: sport, voyages, cuisine, cinéma, jeux vidéo et jeux de cartes.</p>
+      <p class="profile-text">Mon parcours vers l’informatique n’a pas été linéaire&nbsp;: baccalauréat en Tunisie, demande de visa étudiant, nouveau départ en Allemagne en 2018, allemand appris jusqu’au niveau C1, études d’informatique à la TH Köln. En parallèle, j’ai fait du bénévolat dans l’aide de voisinage et travaillé dans des hôtels berlinois (Ritz-Carlton, Marriott) et en restauration – j’y ai appris le contact client, le travail en équipe sous pression et la fiabilité. Loisirs&nbsp;: sport, voyages, cuisine, cinéma, jeux vidéo et jeux de cartes.</p>
       <p class="profile-text">Aujourd’hui, je suis Full-Stack Developer chez KERAVONOS GmbH (à temps plein depuis 10/2025, auparavant 2,5 ans étudiant salarié) et j’y réalise aussi en autonomie des projets clients pour ABUS Kransysteme GmbH. Je travaille avec rigueur, créativité et sens des solutions, et je crée mes propres produits, de l’idée à la mise en production. Domaines&nbsp;: Python/FastAPI, Vue&nbsp;3/TypeScript et IA, avec une pratique intensive de l’agentic coding (Claude Code), revue de code et tests. Ouvert au télétravail et à Munich.</p>
     </section>
 
@@ -324,7 +327,7 @@
       <div class="gantt">
         <div class="g-row"><div class="g-label">Développement<br><small>3 ans 10 mois</small></div><div class="g-track"><span class="g-bar dev" style="grid-column: 41 / 42"></span><span class="g-bar dev" style="grid-column: 42 / 52">Étudiant salarié</span><span class="g-bar dev" style="grid-column: 52 / 57">Temps plein</span></div></div>
         <div class="g-row"><div class="g-label">Mes produits<br><small>10 projets</small></div><div class="g-track"><span class="g-bar own" style="grid-column: 53 / 57">IA</span></div></div>
-        <div class="g-row"><div class="g-label">Lycée &amp; études</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">Baccalauréat, Sfax</span><span class="g-bar edu" style="grid-column: 21 / 29">Allemand C1</span><span class="g-bar edu" style="grid-column: 32 / 52">Licence informatique · 5 ans</span></div></div>
+        <div class="g-row"><div class="g-label">Lycée &amp; études</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">Baccalauréat, Sfax</span><span class="g-bar vis" style="grid-column: 19 / 21"></span><span class="g-bar edu" style="grid-column: 21 / 29">Allemand C1</span><span class="g-bar edu" style="grid-column: 32 / 52">Licence informatique · 5 ans</span></div></div>
         <div class="g-row"><div class="g-label">Jobs étudiants<br><small>4 ans</small></div><div class="g-track"><span class="g-bar job" style="grid-column: 29 / 33">Hôtel</span><span class="g-bar job" style="grid-column: 33 / 41">Dunkin’ 2 ans</span><span class="g-bar job" style="grid-column: 41 / 45">Serveur</span></div></div>
         <div class="g-row"><div class="g-label">Bénévolat<br><small>2 ans</small></div><div class="g-track"><span class="g-bar vol" style="grid-column: 21 / 29">Heidelberg</span></div></div>
         <div class="g-axis"><div></div><div class="g-years"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
@@ -342,7 +345,7 @@
           <ul class="entry-bullets">
             <li>Applications web et plateformes d’IA avec Vue&nbsp;3, FastAPI et PostgreSQL</li>
             <li>Pronto&nbsp;: signaux d’achat détectés par IA, textes de vente personnalisés (OpenAI)</li>
-            <li>Évolution du chat interne en temps réel de l’entreprise</li>
+            <li>Évolution du chat interne utilisé par toute l’équipe (10 personnes)</li>
             <li>Projets clients pour ABUS Kransysteme GmbH</li>
           </ul>
           <div class="tag-row">
@@ -390,7 +393,7 @@
         <div class="entry-date">2023 – 2024</div>
         <div class="entry-body entry-line">
           <div class="entry-title">Serveur (job étudiant)</div>
-          <div class="entry-org">Restauration</div>
+          <div class="entry-org">Kunstwerk · Gummersbach</div>
         </div>
       </div>
 
@@ -405,8 +408,8 @@
       <div class="entry">
         <div class="entry-date">2020 – 2021</div>
         <div class="entry-body entry-line">
-          <div class="entry-title">Employé de service&nbsp;: serveur et réception (job étudiant)</div>
-          <div class="entry-org">Hôtellerie</div>
+          <div class="entry-title">Serveur et réception (job étudiant)</div>
+          <div class="entry-org">Berlin Marriott · The Ritz-Carlton Berlin</div>
         </div>
       </div>
 
@@ -585,33 +588,10 @@
 
     <section class="section">
       <div class="section-title"><span>Stack technique</span></div>
-      <div class="tag-row">
-        <span class="tag">Python</span>
-        <span class="tag">FastAPI</span>
-        <span class="tag">Vue 3</span>
-        <span class="tag">TypeScript</span>
-        <span class="tag">PostgreSQL</span>
-        <span class="tag">Docker</span>
-        <span class="tag">OpenAI API</span>
-        <span class="tag">Claude API</span>
-        <span class="tag">React</span>
-        <span class="tag">Next.js</span>
-        <span class="tag">Java / Spring Boot</span>
-        <span class="tag">C# / .NET</span>
-        <span class="tag">WebGL</span>
-        <span class="tag">TensorFlow</span>
-        <span class="tag">PyTorch</span>
-        <span class="tag">LangChain</span>
-        <span class="tag">WebSockets</span>
-        <span class="tag">OAuth 2.0</span>
-        <span class="tag">GitHub Actions</span>
-        <span class="tag">Tailwind CSS</span>
-        <span class="tag">Nginx</span>
-        <span class="tag">Linux</span>
-        <span class="tag">Caddy</span>
-        <span class="tag">Prometheus</span>
-        <span class="tag">Grafana</span>
-      </div>
+      <div class="tag-row"><span class="tag-label">Cœur&nbsp;:</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">OpenAI API</span><span class="tag">Claude API</span></div>
+      <div class="tag-row"><span class="tag-label">Autres&nbsp;:</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Java / Spring Boot</span><span class="tag">C# / .NET</span><span class="tag">Tailwind CSS</span><span class="tag">WebSockets</span><span class="tag">OAuth 2.0</span><span class="tag">WebGL</span></div>
+      <div class="tag-row"><span class="tag-label">IA/ML&nbsp;:</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">LangChain</span></div>
+      <div class="tag-row"><span class="tag-label">Exploitation&nbsp;:</span><span class="tag">Linux</span><span class="tag">GitHub Actions</span><span class="tag">Nginx</span><span class="tag">Caddy</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
     </section>
 
 
