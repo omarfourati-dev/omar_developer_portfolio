@@ -175,6 +175,15 @@ Baccalaureate (mathematics track), 2013 – 2017
 - Volunteer neighbourhood support, Ökumenische Nachbarschaftshilfe, Heidelberg (2018 – 2020)
 
 ## Certifications
+- KI für gemeinnützige Organisationen – Professional Certificate (AI for Nonprofits; Microsoft Elevate, LinkedIn & NetHope, 2026; 2 courses on responsible AI, AI governance and AI readiness)
+- KI gezielt in Ihrer gemeinnützigen Organisation einsetzen (Microsoft & NetHope, LinkedIn Learning, 2026)
+- KI gezielt in Ihrer Rolle in einer gemeinnützigen Organisation einsetzen (Microsoft & NetHope, LinkedIn Learning, 2026)
+- Copilot in Excel: KI-unterstützte Datenanalyse (LinkedIn Learning, 2026)
+- Copilot in PowerPoint: Vom Prompt zur Präsentation (LinkedIn Learning, 2026)
+- Generative KI im Kreativprozess: Ideenfindung beschleunigen, Konzepte schärfen (LinkedIn Learning, 2026)
+- KI-Produktivitätsbooster für Arbeit und Karriere (LinkedIn Learning, 2026)
+- Cybersecurity-Bedrohungen im Überblick (LinkedIn Learning, 2026)
+- Cybersecurity Awareness: Cybersecurity-Terminologie (LinkedIn Learning, 2026)
 - Learning path: Erhöhen Sie Ihre Produktivität mit generativer KI (Boost Your Productivity with Generative AI; Microsoft & LinkedIn Learning, 2026; 5 courses on Microsoft 365 Copilot, prompting and AI productivity)
 - Grundwissen Projektmanagement – Professional Certificate (Career Essentials, Microsoft & LinkedIn Learning, 2026; 13 courses, passed final exam)
 - Learning path: Projektmanager:in werden (LinkedIn Learning, 2026; all 13 project management courses)
