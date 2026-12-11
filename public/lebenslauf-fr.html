@@ -180,6 +180,29 @@
   .tl-item.now::before { background: var(--accent); }
   .tl-year { font-size: 8.5pt; font-weight: 700; color: var(--accent); line-height: 1.2; }
   .tl-text { font-size: 7.5pt; color: var(--muted); line-height: 1.3; margin-top: 0.5mm; }
+  /* ── WERDEGANG ALS BALKEN: Länge = Dauer (Quartale 2013–2026) ── */
+  .gantt { margin-top: 1.5mm; break-inside: avoid; }
+  .g-row, .g-axis { display: grid; grid-template-columns: 31mm 1fr; column-gap: 3mm; align-items: center; }
+  .g-row { margin-bottom: 1mm; }
+  .g-label { font-size: 7.5pt; font-weight: 600; color: var(--ink); line-height: 1.1; }
+  .g-label small { font-size: 6.5pt; font-weight: 500; color: var(--subtle); }
+  .g-track {
+    display: grid; grid-template-columns: repeat(56, 1fr); height: 4.4mm;
+    background-image: linear-gradient(to right, var(--rule) 1px, transparent 1px);
+    background-size: calc(100% / 14) 100%;
+  }
+  html[dir="rtl"] .g-track { background-image: linear-gradient(to left, var(--rule) 1px, transparent 1px); }
+  .g-bar {
+    grid-row: 1; font-size: 6.3pt; font-weight: 600; line-height: 4.4mm; white-space: nowrap; overflow: hidden;
+    padding: 0 1mm; border-radius: 2px; color: var(--white); border-inline-start: 1px solid var(--white);
+  }
+  .g-bar.dev { background: var(--accent); }
+  .g-bar.own { background: #2E75B6; }
+  .g-bar.edu { background: #5B7FA6; }
+  .g-bar.job { background: #A9BCD2; color: var(--ink); }
+  .g-bar.vol { background: #D3DDE8; color: var(--ink); }
+  .g-years { display: grid; grid-template-columns: repeat(14, 1fr); font-size: 6.3pt; color: var(--subtle); font-variant-numeric: tabular-nums; }
+  .g-years span { padding-inline-start: 0.6mm; }
 
   .entry-bullets { list-style: none; margin-top: 1px; }
   .entry-bullets li {
@@ -272,6 +295,10 @@
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
           Permis de travail (§ 18b), sans parrainage de visa
         </span>
+        <span class="contact-item">
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          Marié
+        </span>
         <span class="contact-item" style="grid-column: 1 / -1">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
           Arabe: langue maternelle · Allemand: C1 · Français: C1 · Anglais: B2
@@ -288,20 +315,19 @@
 
     <section class="section">
       <div class="section-title"><span>À propos de moi</span></div>
-      <p class="profile-text">Mon parcours vers l’informatique n’a pas été linéaire&nbsp;: baccalauréat en Tunisie, nouveau départ en Allemagne en 2018, allemand appris jusqu’au niveau C1, études d’informatique à la TH Köln. En parallèle, j’ai fait du bénévolat dans l’aide de voisinage et travaillé dans la restauration – j’y ai appris le contact humain, le travail en équipe sous pression et la fiabilité. Loisirs&nbsp;: sport, voyages, cuisine, cinéma, jeux vidéo et jeux de cartes.</p>
-      <p class="profile-text">Aujourd’hui, je suis Full-Stack Developer chez KERAVONOS GmbH (à temps plein depuis 10/2025, auparavant 2,5 ans étudiant salarié) et j’y réalise aussi en autonomie des projets clients pour ABUS Kransysteme GmbH. Je travaille avec rigueur, créativité et sens des solutions, et je développe sur mon temps libre mes propres produits, de l’idée à la mise en production. Domaines&nbsp;: Python/FastAPI, Vue&nbsp;3/TypeScript et intégration de l’IA. Ouvert au télétravail et à Munich.</p>
+      <p class="profile-text">Mon parcours vers l’informatique n’a pas été linéaire&nbsp;: baccalauréat en Tunisie, nouveau départ en Allemagne en 2018, allemand appris jusqu’au niveau C1, études d’informatique à la TH Köln. En parallèle, j’ai fait du bénévolat dans l’aide de voisinage et travaillé dans l’hôtellerie et la restauration – j’y ai appris le contact client, le travail en équipe sous pression et la fiabilité. Loisirs&nbsp;: sport, voyages, cuisine, cinéma, jeux vidéo et jeux de cartes.</p>
+      <p class="profile-text">Aujourd’hui, je suis Full-Stack Developer chez KERAVONOS GmbH (à temps plein depuis 10/2025, auparavant 2,5 ans étudiant salarié) et j’y réalise aussi en autonomie des projets clients pour ABUS Kransysteme GmbH. Je travaille avec rigueur, créativité et sens des solutions, et je crée mes propres produits, de l’idée à la mise en production. Domaines&nbsp;: Python/FastAPI, Vue&nbsp;3/TypeScript et IA, avec une pratique intensive de l’agentic coding (Claude Code), revue de code et tests. Ouvert au télétravail et à Munich.</p>
     </section>
 
     <section class="section">
       <div class="section-title"><span>Parcours en un coup d’œil</span></div>
-      <div class="timeline">
-        <div class="tl-item"><div class="tl-year">2017</div><div class="tl-text">Baccalauréat, Sfax (Tunisie)</div></div>
-        <div class="tl-item"><div class="tl-year">2018</div><div class="tl-text">Nouveau départ en Allemagne (Heidelberg)</div></div>
-        <div class="tl-item"><div class="tl-year">2020</div><div class="tl-text">Études d’informatique, TH Köln</div></div>
-        <div class="tl-item"><div class="tl-year">2021</div><div class="tl-text">Job étudiant chez Dunkin’ Donuts</div></div>
-        <div class="tl-item"><div class="tl-year">2023</div><div class="tl-text">Étudiant salarié chez KERAVONOS, serveur</div></div>
-        <div class="tl-item"><div class="tl-year">2025</div><div class="tl-text">Licence, développeur à temps plein</div></div>
-        <div class="tl-item now"><div class="tl-year">2026</div><div class="tl-text">Mes produits IA en ligne</div></div>
+      <div class="gantt">
+        <div class="g-row"><div class="g-label">Développement<br><small>3 ans 10 mois</small></div><div class="g-track"><span class="g-bar dev" style="grid-column: 41 / 42"></span><span class="g-bar dev" style="grid-column: 42 / 52">Étudiant salarié</span><span class="g-bar dev" style="grid-column: 52 / 57">Temps plein</span></div></div>
+        <div class="g-row"><div class="g-label">Mes produits<br><small>10 projets</small></div><div class="g-track"><span class="g-bar own" style="grid-column: 53 / 57">IA</span></div></div>
+        <div class="g-row"><div class="g-label">Lycée &amp; études</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">Baccalauréat, Sfax</span><span class="g-bar edu" style="grid-column: 21 / 29">Allemand C1</span><span class="g-bar edu" style="grid-column: 32 / 52">Licence informatique · 5 ans</span></div></div>
+        <div class="g-row"><div class="g-label">Jobs étudiants<br><small>4 ans</small></div><div class="g-track"><span class="g-bar job" style="grid-column: 29 / 33">Hôtel</span><span class="g-bar job" style="grid-column: 33 / 41">Dunkin’ 2 ans</span><span class="g-bar job" style="grid-column: 41 / 45">Serveur</span></div></div>
+        <div class="g-row"><div class="g-label">Bénévolat<br><small>2 ans</small></div><div class="g-track"><span class="g-bar vol" style="grid-column: 21 / 29">Heidelberg</span></div></div>
+        <div class="g-axis"><div></div><div class="g-years"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
       </div>
     </section>
 
@@ -371,8 +397,16 @@
       <div class="entry">
         <div class="entry-date">2021 – 2023</div>
         <div class="entry-body entry-line">
-          <div class="entry-title">Employé polyvalent (job étudiant)</div>
+          <div class="entry-title">Vendeur (job étudiant)</div>
           <div class="entry-org">Shahia Food GmbH · Dunkin’ Donuts</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">2020 – 2021</div>
+        <div class="entry-body entry-line">
+          <div class="entry-title">Employé de service&nbsp;: serveur et réception (job étudiant)</div>
+          <div class="entry-org">Hôtellerie</div>
         </div>
       </div>
 
@@ -470,55 +504,11 @@
 
       <div class="entry">
         <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">Pronostics sportifs par IA (en ligne)</div>
-          <div class="entry-org">ki-fussball-prognosen.de</div>
-          <div class="entry-note">Pronostics de football par IA avec plusieurs LLM et un système de consensus</div>
-          <div class="tag-row">
-            <span class="tag-label">Technologies&nbsp;:</span>
-            <span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">Docker</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">SecureVault – clés privées (en ligne)</div>
-          <div class="entry-org">securevault.omarfourati.de</div>
-          <div class="entry-note">PWA de mots de passe, chiffrement AES-256-GCM côté client, architecture zero-knowledge</div>
-          <div class="tag-row">
-            <span class="tag-label">Technologies&nbsp;:</span>
-            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">Nginx</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">DayFlow (en ligne)</div>
-          <div class="entry-org">tnt.sg-digital.de</div>
-          <div class="entry-note">Application de productivité&nbsp;: planification des tâches, tableau d’idées et collection de liens</div>
-          <div class="tag-row">
-            <span class="tag-label">Technologies&nbsp;:</span>
-            <span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">TypeScript</span><span class="tag">Zustand</span><span class="tag">Playwright</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
         <div class="entry-body">
-          <div class="entry-title">Trading-Bot</div>
-          <div class="entry-note">Trading algorithmique&nbsp;: prévisions ML, analyse technique, backtesting, suivi via MetaTrader5</div>
-          <div class="tag-row">
-            <span class="tag-label">Technologies&nbsp;:</span>
-            <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">LangChain</span><span class="tag">XGBoost</span><span class="tag">PostgreSQL</span>
-          </div>
+          <div class="entry-title">Autres projets</div>
+          <div class="entry-note">Pronostics sportifs IA (Next.js, plusieurs LLM) · SecureVault, gestionnaire de mots de passe (React, AES-256) · DayFlow (Next.js, Supabase) · Bot de trading (Python, TensorFlow, PyTorch)</div>
         </div>
       </div>
-
     </section>
 
     <section class="section">
@@ -588,7 +578,7 @@
         <div class="entry-date">2022 – 2023</div>
         <div class="entry-body entry-line">
           <div class="entry-title">Assurance qualité logicielle · Gestion du stress</div>
-          <div class="entry-org">German Testing Board / TH Köln</div>
+          <div class="entry-org">TH Köln</div>
         </div>
       </div>
     </section>

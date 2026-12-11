@@ -180,6 +180,29 @@
   .tl-item.now::before { background: var(--accent); }
   .tl-year { font-size: 8.5pt; font-weight: 700; color: var(--accent); line-height: 1.2; }
   .tl-text { font-size: 7.5pt; color: var(--muted); line-height: 1.3; margin-top: 0.5mm; }
+  /* ── WERDEGANG ALS BALKEN: Länge = Dauer (Quartale 2013–2026) ── */
+  .gantt { margin-top: 1.5mm; break-inside: avoid; }
+  .g-row, .g-axis { display: grid; grid-template-columns: 31mm 1fr; column-gap: 3mm; align-items: center; }
+  .g-row { margin-bottom: 1mm; }
+  .g-label { font-size: 7.5pt; font-weight: 600; color: var(--ink); line-height: 1.1; }
+  .g-label small { font-size: 6.5pt; font-weight: 500; color: var(--subtle); }
+  .g-track {
+    display: grid; grid-template-columns: repeat(56, 1fr); height: 4.4mm;
+    background-image: linear-gradient(to right, var(--rule) 1px, transparent 1px);
+    background-size: calc(100% / 14) 100%;
+  }
+  html[dir="rtl"] .g-track { background-image: linear-gradient(to left, var(--rule) 1px, transparent 1px); }
+  .g-bar {
+    grid-row: 1; font-size: 6.3pt; font-weight: 600; line-height: 4.4mm; white-space: nowrap; overflow: hidden;
+    padding: 0 1mm; border-radius: 2px; color: var(--white); border-inline-start: 1px solid var(--white);
+  }
+  .g-bar.dev { background: var(--accent); }
+  .g-bar.own { background: #2E75B6; }
+  .g-bar.edu { background: #5B7FA6; }
+  .g-bar.job { background: #A9BCD2; color: var(--ink); }
+  .g-bar.vol { background: #D3DDE8; color: var(--ink); }
+  .g-years { display: grid; grid-template-columns: repeat(14, 1fr); font-size: 6.3pt; color: var(--subtle); font-variant-numeric: tabular-nums; }
+  .g-years span { padding-inline-start: 0.6mm; }
 
   .entry-bullets { list-style: none; margin-top: 1px; }
   .entry-bullets li {
@@ -282,6 +305,10 @@
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
           تصريح عمل وفق المادة 18b، دون الحاجة إلى تأشيرة
         </span>
+        <span class="contact-item">
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          متزوج
+        </span>
         <span class="contact-item" style="grid-column: 1 / -1">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
           العربية: اللغة الأم · الألمانية: C1 · الفرنسية: C1 · الإنجليزية: B2
@@ -298,20 +325,19 @@
 
     <section class="section">
       <div class="section-title"><span>نبذة عني</span></div>
-      <p class="profile-text">لم يكن طريقي إلى البرمجة مستقيمًا: البكالوريا في تونس، ثم بداية جديدة في ألمانيا عام <bdi>2018</bdi>، تعلّمت الألمانية حتى مستوى <bdi>C1</bdi> ودرست علوم الحاسوب في <bdi>TH Köln</bdi>. وإلى جانب ذلك تطوّعت في مساعدة الجيران وعملت في قطاع المطاعم، حيث تعلّمت التعامل مع الناس والعمل ضمن فريق تحت الضغط والالتزام بالمسؤولية. في وقت فراغي أمارس الرياضة وأحب السفر والطبخ والأفلام وألعاب الفيديو والورق.</p>
-      <p class="profile-text">أعمل اليوم مطوّر <bdi>Full-Stack</bdi> لدى <bdi>KERAVONOS GmbH</bdi> (بدوام كامل منذ <bdi>10/2025</bdi>، وقبلها عامان ونصف طالبًا عاملًا)، وأنفّذ هناك أيضًا مشاريع للعميل <bdi>ABUS Kransysteme GmbH</bdi> باستقلالية. أعمل بجدّ وإبداع وبتركيز على الحلول، وأبني في وقتي الخاص منتجاتي من الفكرة حتى التشغيل الفعلي. مجالات التركيز: <bdi>Python/FastAPI</bdi> و<bdi>Vue&nbsp;3/TypeScript</bdi> ودمج الذكاء الاصطناعي. منفتح على العمل عن بُعد وعلى ميونخ.</p>
+      <p class="profile-text">لم يكن طريقي إلى البرمجة مستقيمًا: البكالوريا في تونس، ثم بداية جديدة في ألمانيا عام <bdi>2018</bdi>، تعلّمت الألمانية حتى مستوى <bdi>C1</bdi> ودرست علوم الحاسوب في <bdi>TH Köln</bdi>. وإلى جانب ذلك تطوّعت في مساعدة الجيران وعملت في الفنادق وقطاع المطاعم، حيث تعلّمت التعامل مع الناس والعمل ضمن فريق تحت الضغط والالتزام بالمسؤولية. هواياتي: الرياضة والسفر والطبخ والأفلام وألعاب الفيديو والورق.</p>
+      <p class="profile-text">أعمل اليوم مطوّر <bdi>Full-Stack</bdi> لدى <bdi>KERAVONOS GmbH</bdi> (بدوام كامل منذ <bdi>10/2025</bdi>، وقبلها عامان ونصف طالبًا عاملًا)، وأنفّذ هناك أيضًا مشاريع للعميل <bdi>ABUS Kransysteme GmbH</bdi> باستقلالية. أعمل بجدّ وإبداع وبتركيز على الحلول، وأبني في وقتي الخاص منتجاتي من الفكرة حتى التشغيل الفعلي. مجالات التركيز: <bdi>Python/FastAPI</bdi> و<bdi>Vue&nbsp;3/TypeScript</bdi> ودمج الذكاء الاصطناعي، مع عمل مكثّف بالبرمجة الوكيلية عبر <bdi>Claude Code</bdi> ومراجعة الكود والاختبارات. منفتح على العمل عن بُعد وعلى ميونخ.</p>
     </section>
 
     <section class="section">
       <div class="section-title"><span>مسيرتي باختصار</span></div>
-      <div class="timeline">
-        <div class="tl-item"><div class="tl-year">2017</div><div class="tl-text">البكالوريا، صفاقس (تونس)</div></div>
-        <div class="tl-item"><div class="tl-year">2018</div><div class="tl-text">بداية جديدة في ألمانيا (هايدلبرغ)</div></div>
-        <div class="tl-item"><div class="tl-year">2020</div><div class="tl-text">دراسة علوم الحاسوب، <bdi>TH Köln</bdi></div></div>
-        <div class="tl-item"><div class="tl-year">2021</div><div class="tl-text">عمل جانبي لدى <bdi>Dunkin’ Donuts</bdi></div></div>
-        <div class="tl-item"><div class="tl-year">2023</div><div class="tl-text">طالب عامل لدى <bdi>KERAVONOS</bdi>، نادل</div></div>
-        <div class="tl-item"><div class="tl-year">2025</div><div class="tl-text">بكالوريوس، مطوّر بدوام كامل</div></div>
-        <div class="tl-item now"><div class="tl-year">2026</div><div class="tl-text">منتجاتي بالذكاء الاصطناعي متاحة</div></div>
+      <div class="gantt">
+        <div class="g-row"><div class="g-label">تطوير البرمجيات<br><small>3 سنوات و10 أشهر</small></div><div class="g-track"><span class="g-bar dev" style="grid-column: 41 / 42"></span><span class="g-bar dev" style="grid-column: 42 / 52">طالب عامل</span><span class="g-bar dev" style="grid-column: 52 / 57">دوام كامل</span></div></div>
+        <div class="g-row"><div class="g-label">منتجاتي<br><small>10 مشاريع</small></div><div class="g-track"><span class="g-bar own" style="grid-column: 53 / 57"><bdi>AI</bdi></span></div></div>
+        <div class="g-row"><div class="g-label">الدراسة</div><div class="g-track"><span class="g-bar edu" style="grid-column: 1 / 19">البكالوريا، صفاقس</span><span class="g-bar edu" style="grid-column: 21 / 29">الألمانية <bdi>C1</bdi></span><span class="g-bar edu" style="grid-column: 32 / 52">بكالوريوس علوم الحاسوب · 5 سنوات</span></div></div>
+        <div class="g-row"><div class="g-label">أعمال جانبية<br><small>4 سنوات</small></div><div class="g-track"><span class="g-bar job" style="grid-column: 29 / 33">فندق</span><span class="g-bar job" style="grid-column: 33 / 41"><bdi>Dunkin’</bdi> سنتان</span><span class="g-bar job" style="grid-column: 41 / 45">نادل</span></div></div>
+        <div class="g-row"><div class="g-label">عمل تطوعي<br><small>سنتان</small></div><div class="g-track"><span class="g-bar vol" style="grid-column: 21 / 29">هايدلبرغ</span></div></div>
+        <div class="g-axis"><div></div><div class="g-years"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
       </div>
     </section>
 
@@ -381,8 +407,16 @@
       <div class="entry">
         <div class="entry-date">2021 – 2023</div>
         <div class="entry-body entry-line">
-          <div class="entry-title">موظف خدمة (عمل جانبي)</div>
+          <div class="entry-title">بائع (عمل جانبي)</div>
           <div class="entry-org"><bdi>Shahia Food GmbH · Dunkin’ Donuts</bdi></div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">2020 – 2021</div>
+        <div class="entry-body entry-line">
+          <div class="entry-title">موظف خدمة: نادل واستقبال (عمل جانبي)</div>
+          <div class="entry-org">قطاع الفنادق</div>
         </div>
       </div>
 
@@ -480,55 +514,11 @@
 
       <div class="entry">
         <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title">توقعات رياضية بالذكاء الاصطناعي</div>
-          <div class="entry-org"><bdi>ki-fussball-prognosen.de</bdi></div>
-          <div class="entry-note">توقعات لمباريات كرة القدم بعدة نماذج لغوية ونظام للتوافق بينها</div>
-          <div class="tag-row">
-            <span class="tag-label">خبرة في:</span>
-            <span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">Docker</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title"><bdi>SecureVault</bdi> – مدير المفاتيح الخاصة</div>
-          <div class="entry-org"><bdi>securevault.omarfourati.de</bdi></div>
-          <div class="entry-note">تطبيق <bdi>PWA</bdi> لإدارة كلمات المرور مع تشفير <bdi>AES-256-GCM</bdi> على جهاز المستخدم وبنية <bdi>Zero-Knowledge</bdi></div>
-          <div class="tag-row">
-            <span class="tag-label">خبرة في:</span>
-            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">Nginx</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
-        <div class="entry-body entry-line">
-          <div class="entry-title"><bdi>DayFlow</bdi></div>
-          <div class="entry-org"><bdi>tnt.sg-digital.de</bdi></div>
-          <div class="entry-note">تطبيق إنتاجية لتخطيط المهام مع لوحة أفكار ومجموعة روابط</div>
-          <div class="tag-row">
-            <span class="tag-label">خبرة في:</span>
-            <span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">TypeScript</span><span class="tag">Zustand</span><span class="tag">Playwright</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date">2026</div>
         <div class="entry-body">
-          <div class="entry-title"><bdi>Trading-Bot</bdi></div>
-          <div class="entry-note">تداول خوارزمي: توقعات بالتعلّم الآلي، وتحليل فني، واختبار رجعي، ومراقبة مباشرة عبر <bdi>MetaTrader5</bdi></div>
-          <div class="tag-row">
-            <span class="tag-label">خبرة في:</span>
-            <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">LangChain</span><span class="tag">XGBoost</span><span class="tag">PostgreSQL</span>
-          </div>
+          <div class="entry-title">مشاريع أخرى</div>
+          <div class="entry-note">توقعات رياضية بالذكاء الاصطناعي (<bdi>Next.js</bdi>) · <bdi>SecureVault</bdi> لإدارة كلمات المرور (<bdi>React, AES-256</bdi>) · <bdi>DayFlow</bdi> (<bdi>Next.js, Supabase</bdi>) · روبوت تداول (<bdi>Python, TensorFlow, PyTorch</bdi>)</div>
         </div>
       </div>
-
     </section>
 
     <section class="section">
@@ -598,7 +588,7 @@
         <div class="entry-date">2022 – 2023</div>
         <div class="entry-body entry-line">
           <div class="entry-title">ضمان جودة البرمجيات · إدارة الضغوط</div>
-          <div class="entry-org"><bdi>German Testing Board / TH Köln</bdi></div>
+          <div class="entry-org"><bdi>TH Köln</bdi></div>
         </div>
       </div>
     </section>
