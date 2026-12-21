@@ -36,7 +36,7 @@ Developer – fully remote, within Germany. He holds an EU Blue Card
 - Python, FastAPI, REST APIs (expert); WebSockets, Node.js (advanced); Java / Spring Boot, C# / .NET, Go, Kotlin / Ktor, Server-Sent Events
 
 ### AI & Agentic Coding
-- LLM integration, OpenAI API, Claude API, prompt engineering (expert); Gemini API (advanced); Spring AI, speech AI (OpenAI Realtime, Azure Speech, Google Cloud TTS), LangChain, TensorFlow / PyTorch
+- LLM integration, OpenAI API, Claude API, prompt engineering (expert); Gemini API (advanced); Spring AI, local LLMs (Ollama), speech AI (OpenAI Realtime, Azure Speech, Google Cloud TTS, whisper.cpp), LangChain, TensorFlow / PyTorch
 - Agentic coding with Claude Code (task decomposition, agent steering, code review and automated tests as quality gates)
 
 ### Databases
@@ -52,6 +52,16 @@ Developer – fully remote, within Germany. He holds an EU Blue Card
 - German (C1), English (B2), French (C1), Arabic (Native)
 
 ## Selected Projects
+
+### PromptToInvoice (E-Invoices from a Sentence)
+Type or say in one sentence what you did, and get a validated German e-invoice: ZUGFeRD PDF and XRechnung.
+A local LLM (Ollama, gemma) on Omar's own server reads the sentence; whisper.cpp turns speech into text. Customer
+data never leaves the server and is never written to disk. The invoice itself is built without AI: amounts and VAT
+are recalculated, missing details are asked for, and the result is checked with the official KoSIT validator and
+veraPDF. Own logo on the invoice, a fair queue with live progress (SSE), UI in German, English, French, Arabic and
+Turkish. More than 2,800 automated tests (JUnit, Vitest, Playwright), deployed via GitHub Actions with Docker.
+Stack: Java 21, Spring Boot 3.5, Mustang, Ollama, whisper.cpp, Vue 3, TypeScript, Docker
+Live: https://prompttoinvoice.omarfourati.de
 
 ### Daftar (Appointment & Practice Management for Doctors in Tunisia)
 Multi-tenant SaaS for medical practices of all specialties in Tunisia, in French and Arabic (RTL), installable as a

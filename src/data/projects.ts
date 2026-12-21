@@ -16,6 +16,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "prompttoinvoice",
+    title: "PromptToInvoice",
+    description: {
+      de: "E-Rechnungen aus einem Satz: Man schreibt oder sagt, was man gemacht hat, und bekommt ein geprüftes ZUGFeRD-PDF und eine XRechnung. Ein lokales LLM (Ollama) auf dem eigenen Server liest den Satz aus, whisper.cpp macht aus Sprache Text. Kundendaten verlassen den Server nie und landen nicht auf der Platte. Die Rechnung selbst entsteht ohne KI: Beträge und Steuern werden nachgerechnet, fehlende Angaben gezielt erfragt und das Ergebnis mit den offiziellen KoSIT-Regeln und veraPDF geprüft. Dazu eigenes Logo, Warteschlange mit Live-Fortschritt, Oberfläche in fünf Sprachen. Spring Boot 3.5 (Java 21) mit Mustang, Vue 3, über 2.800 automatisierte Tests inklusive Playwright.",
+      en: "E-invoices from a single sentence: you type or say what you did and get a validated ZUGFeRD PDF and an XRechnung. A local LLM (Ollama) on my own server reads the sentence, whisper.cpp turns speech into text. Customer data never leaves the server and never touches the disk. The invoice itself is built without AI: amounts and taxes are recalculated, missing details are asked for, and the result is checked against the official KoSIT rules and veraPDF. Plus your own logo, a queue with live progress and a UI in five languages. Spring Boot 3.5 (Java 21) with Mustang, Vue 3, more than 2,800 automated tests including Playwright.",
+      fr: "Des factures électroniques à partir d’une phrase : on écrit ou on dit ce qu’on a fait et on obtient un PDF ZUGFeRD et une XRechnung validés. Un LLM local (Ollama) sur mon propre serveur lit la phrase, whisper.cpp transforme la voix en texte. Les données clients ne quittent jamais le serveur et ne sont jamais écrites sur disque. La facture elle-même est produite sans IA : montants et taxes sont recalculés, les informations manquantes sont demandées et le résultat est vérifié avec les règles officielles KoSIT et veraPDF. S’y ajoutent son propre logo, une file d’attente avec progression en direct et une interface en cinq langues. Spring Boot 3.5 (Java 21) avec Mustang, Vue 3, plus de 2 800 tests automatisés dont Playwright.",
+      ar: "فواتير إلكترونية من جملة واحدة: تكتب أو تقول ما أنجزته فتحصل على ملف PDF بصيغة ZUGFeRD وعلى XRechnung بعد التحقق منهما. يقرأ نموذج لغوي محلي (Ollama) على خادمي الخاص الجملة، ويحوّل whisper.cpp الكلام إلى نص. لا تغادر بيانات العملاء الخادم أبدًا ولا تُكتب على القرص. أما الفاتورة نفسها فتُنشأ دون ذكاء اصطناعي: تُعاد حساب المبالغ والضرائب، ويُسأل عن البيانات الناقصة، ويُتحقق من النتيجة بقواعد KoSIT الرسمية وveraPDF. بالإضافة إلى شعار خاص وطابور انتظار مع عرض مباشر للتقدم وواجهة بخمس لغات. Spring Boot 3.5 (Java 21) مع Mustang وVue 3، وأكثر من 2800 اختبار آلي من بينها Playwright.",
+    },
+    tags: ["Java 21", "Spring Boot", "Ollama (local LLM)", "whisper.cpp", "XRechnung / ZUGFeRD", "Vue 3", "TypeScript", "Docker", "Playwright"],
+    demo: "https://prompttoinvoice.omarfourati.de/",
+    featured: true,
+    category: "ai",
+  },
+  {
     id: "daftar",
     title: "Daftar",
     description: {
